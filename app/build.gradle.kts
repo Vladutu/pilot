@@ -11,7 +11,9 @@ android {
     namespace = "com.vladutu.pilot"
     // compileSdk can move ahead freely; targetSdk stays 34 on purpose — raising it
     // changes runtime behavior (stricter background-activity-launch rules etc.).
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     defaultConfig {
         applicationId = "com.vladutu.pilot"
